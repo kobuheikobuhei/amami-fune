@@ -1,6 +1,10 @@
 {
-  "fetched_at": "2026-11-29T14:55:48.254Z",
+  "fetched_at": "2026-11-29T15:05:04.165Z",
   "items": [
+    {
+      "guid": "https://marixline.com/service/downstream20261130/",
+      "hash": "normal通常運航"
+    },
     {
       "guid": "https://marixline.com/service/downstream20261128/",
       "hash": "cancelled欠航"
