@@ -1,20 +1,16 @@
 {
-  "fetched_at": "2026-11-29T23:40:05.506Z",
+  "fetched_at": "2026-11-30T03:17:55.339Z",
   "items": [
     {
       "guid": "https://marixline.com/service/downstream20261130/",
       "hash": "normal通常運航"
     },
     {
-      "guid": "https://marixline.com/service/downstream20261128/",
-      "hash": "cancelled欠航"
-    },
-    {
       "guid": "https://marixline.com/service/upstream20261130/",
       "hash": "extra航行経路変更"
     },
     {
-      "guid": "https://marixline.com/service/upstream20261128/",
+      "guid": "https://marixline.com/service/downstream20261128/",
       "hash": "cancelled欠航"
     },
     {
@@ -64,6 +60,10 @@
     {
       "guid": "https://marixline.com/service/downstream20261101/",
       "hash": "conditional条件付運航"
+    },
+    {
+      "guid": "https://marixline.com/service/upstream20261128/",
+      "hash": "cancelled欠航"
     },
     {
       "guid": "https://marixline.com/service/upstream20261126/",
