@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T15:05:04.578Z",
+  "fetched_at": "2026-12-01T05:25:17.592Z",
   "items": [
     {
       "guid": "https://marixline.com/service/downstream20261130/",
@@ -8,110 +8,6 @@
     {
       "guid": "https://marixline.com/service/upstream20261130/",
       "hash": "extra航行経路変更"
-    },
-    {
-      "guid": "https://marixline.com/service/downstream20261128/",
-      "hash": "cancelled欠航"
-    },
-    {
-      "guid": "https://marixline.com/service/downstream20261126/",
-      "hash": "conditional条件付運航"
-    },
-    {
-      "guid": "https://marixline.com/service/downstream20261124/",
-      "hash": "conditional条件付運航"
-    },
-    {
-      "guid": "https://marixline.com/service/downstream20261122/",
-      "hash": "normal通常運航"
-    },
-    {
-      "guid": "https://marixline.com/service/downstream20261120/",
-      "hash": "normal通常運航"
-    },
-    {
-      "guid": "https://marixline.com/service/downstream20261118/",
-      "hash": "normal通常運航"
-    },
-    {
-      "guid": "https://marixline.com/service/downstream20261115/",
-      "hash": "normal通常運航"
-    },
-    {
-      "guid": "https://marixline.com/service/downstream20261112/",
-      "hash": "normal通常運航"
-    },
-    {
-      "guid": "https://marixline.com/service/downstream20261109/",
-      "hash": "extra航行経路変更"
-    },
-    {
-      "guid": "https://marixline.com/service/downstream20261107/",
-      "hash": "conditional条件付運航"
-    },
-    {
-      "guid": "https://marixline.com/service/downstream20261105/",
-      "hash": "conditional条件付運航"
-    },
-    {
-      "guid": "https://marixline.com/service/downstream20261103/",
-      "hash": "conditional条件付運航"
-    },
-    {
-      "guid": "https://marixline.com/service/downstream20261101/",
-      "hash": "conditional条件付運航"
-    },
-    {
-      "guid": "https://marixline.com/service/upstream20261128/",
-      "hash": "cancelled欠航"
-    },
-    {
-      "guid": "https://marixline.com/service/upstream20261126/",
-      "hash": "conditional条件付運航"
-    },
-    {
-      "guid": "https://marixline.com/service/upstream20261124/",
-      "hash": "conditional条件付運航"
-    },
-    {
-      "guid": "https://marixline.com/service/upstream20261122/",
-      "hash": "normal通常運航"
-    },
-    {
-      "guid": "https://marixline.com/service/upstream20261120/",
-      "hash": "normal通常運航"
-    },
-    {
-      "guid": "https://marixline.com/service/upstream20261117/",
-      "hash": "normal通常運航"
-    },
-    {
-      "guid": "https://marixline.com/service/upstream20261114/",
-      "hash": "normal通常運航"
-    },
-    {
-      "guid": "https://marixline.com/service/upstream20261111/",
-      "hash": "cancelled欠航"
-    },
-    {
-      "guid": "https://marixline.com/service/upstream20261109/",
-      "hash": "conditional条件付運航"
-    },
-    {
-      "guid": "https://marixline.com/service/upstream20261107/",
-      "hash": "conditional条件付運航"
-    },
-    {
-      "guid": "https://marixline.com/service/upstream20261105/",
-      "hash": "conditional条件付運航"
-    },
-    {
-      "guid": "https://marixline.com/service/upstream20261103/",
-      "hash": "conditional条件付運航"
-    },
-    {
-      "guid": "https://marixline.com/service/upstream20261101/",
-      "hash": "conditional条件付運航"
     }
   ]
 }
