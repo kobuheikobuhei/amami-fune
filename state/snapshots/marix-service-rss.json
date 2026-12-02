@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-01T05:25:17.592Z",
+  "fetched_at": "2026-12-02T00:58:49.204Z",
   "items": [
     {
-      "guid": "https://marixline.com/service/downstream20261130/",
+      "guid": "https://marixline.com/service/downstream20261202/",
       "hash": "normal通常運航"
     },
     {
-      "guid": "https://marixline.com/service/upstream20261130/",
-      "hash": "extra航行経路変更"
+      "guid": "https://marixline.com/service/upstream20261202/",
+      "hash": "normal通常運航"
     }
   ]
 }

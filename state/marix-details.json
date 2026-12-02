@@ -1,10 +1,4 @@
 {
-  "https://marixline.com/service/upstream20261117/": {
-    "ship": "クイーンコーラルクロス",
-    "port_notes": [],
-    "date": "2026-11-17",
-    "label": "通常運航"
-  },
   "https://marixline.com/service/downstream20261118/": {
     "ship": "クイーンコーラルクロス",
     "port_notes": [],
@@ -128,6 +122,18 @@
     "ship": "クイーンコーラルクロス",
     "port_notes": [],
     "date": "2026-11-30",
+    "label": "通常運航"
+  },
+  "https://marixline.com/service/downstream20261202/": {
+    "ship": "クイーンコーラルプラス",
+    "port_notes": [],
+    "date": "2026-12-02",
+    "label": "通常運航"
+  },
+  "https://marixline.com/service/upstream20261202/": {
+    "ship": "クイーンコーラルクロス",
+    "port_notes": [],
+    "date": "2026-12-02",
     "label": "通常運航"
   }
 }
