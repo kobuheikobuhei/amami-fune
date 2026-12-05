@@ -129,5 +129,17 @@
     "port_notes": [],
     "date": "2026-12-04",
     "label": "通常運航"
+  },
+  "https://marixline.com/service/downstream20261206/": {
+    "ship": "クイーンコーラルプラス",
+    "port_notes": [],
+    "date": "2026-12-06",
+    "label": "通常運航"
+  },
+  "https://marixline.com/service/upstream20261206/": {
+    "ship": "クイーンコーラルクロス",
+    "port_notes": [],
+    "date": "2026-12-06",
+    "label": "通常運航"
   }
 }
