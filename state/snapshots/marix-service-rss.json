@@ -1,37 +1,45 @@
 {
-  "fetched_at": "2026-12-07T23:40:05.374Z",
+  "fetched_at": "2026-12-08T09:42:09.942Z",
   "items": [
     {
-      "guid": "https://marixline.com/service/downstream20261206/",
-      "hash": "conditional条件付運航"
+      "guid": "https://marixline.com/?post_type=service&#038;p=5445",
+      "hash": "2bs6e69ckc9"
     },
     {
-      "guid": "https://marixline.com/service/downstream20261208/",
-      "hash": "conditional条件付運航"
+      "guid": "https://marixline.com/?post_type=service&#038;p=5811",
+      "hash": "es3do6nhbv"
     },
     {
-      "guid": "https://marixline.com/service/upstream20261206/",
-      "hash": "normal通常運航"
+      "guid": "https://marixline.com/?post_type=service&#038;p=5443",
+      "hash": "bi0nc0joqh"
     },
     {
-      "guid": "https://marixline.com/service/upstream20261208/",
-      "hash": "conditional条件付運航"
+      "guid": "https://marixline.com/?post_type=service&#038;p=5809",
+      "hash": "avwyppbxz9"
     },
     {
-      "guid": "https://marixline.com/service/downstream20261204/",
-      "hash": "normal通常運航"
+      "guid": "https://marixline.com/?post_type=service&#038;p=5807",
+      "hash": "xsar7satd1"
     },
     {
-      "guid": "https://marixline.com/service/downstream20261202/",
-      "hash": "normal通常運航"
+      "guid": "https://marixline.com/?post_type=service&#038;p=5441",
+      "hash": "1kdjdxfk34s"
     },
     {
-      "guid": "https://marixline.com/service/upstream20261204/",
-      "hash": "normal通常運航"
+      "guid": "https://marixline.com/?post_type=service&#038;p=5439",
+      "hash": "1ax2d0n0mlj"
     },
     {
-      "guid": "https://marixline.com/service/upstream20261202/",
-      "hash": "normal通常運航"
+      "guid": "https://marixline.com/?post_type=service&#038;p=5805",
+      "hash": "1plss4o0hvm"
+    },
+    {
+      "guid": "https://marixline.com/?post_type=service&#038;p=5437",
+      "hash": "yrlvzg1nod"
+    },
+    {
+      "guid": "https://marixline.com/?post_type=service&#038;p=7039",
+      "hash": "yumnyuarls"
     }
   ]
 }
