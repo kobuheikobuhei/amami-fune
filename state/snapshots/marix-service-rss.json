@@ -1,6 +1,10 @@
 {
-  "fetched_at": "2026-12-09T11:20:04.987Z",
+  "fetched_at": "2026-12-09T21:58:12.925Z",
   "items": [
+    {
+      "guid": "https://marixline.com/service/downstream20261210/",
+      "hash": "normal通常運航"
+    },
     {
       "guid": "https://marixline.com/service/downstream20261208/",
       "hash": "conditional条件付運航"

@@ -148,5 +148,11 @@
     ],
     "date": "2026-12-10",
     "label": "条件付運航"
+  },
+  "https://marixline.com/service/downstream20261210/": {
+    "ship": "クイーンコーラルプラス",
+    "port_notes": [],
+    "date": "2026-12-10",
+    "label": "通常運航"
   }
 }
