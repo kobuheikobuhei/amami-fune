@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T23:40:00.247Z",
+  "at": "2026-12-10T10:13:44.581Z",
   "credential_lengths": {
     "BLOGGER_BLOG_ID": 19,
     "GOOGLE_CLIENT_ID": 72,
@@ -15,7 +15,7 @@
     "mode": "normal",
     "sources": 4,
     "observations": 14,
-    "candidates": 3,
+    "candidates": 1,
     "created": 0,
     "updated": 0,
     "seeded": 0,

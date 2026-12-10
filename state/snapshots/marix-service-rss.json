@@ -1,20 +1,16 @@
 {
-  "fetched_at": "2026-12-09T23:40:04.184Z",
+  "fetched_at": "2026-12-10T10:13:50.019Z",
   "items": [
     {
       "guid": "https://marixline.com/service/downstream20261210/",
       "hash": "normal通常運航"
     },
     {
-      "guid": "https://marixline.com/service/downstream20261208/",
-      "hash": "conditional条件付運航"
-    },
-    {
-      "guid": "https://marixline.com/service/upstream20261208/",
-      "hash": "conditional条件付運航"
-    },
-    {
       "guid": "https://marixline.com/service/upstream20261210/",
+      "hash": "conditional条件付運航"
+    },
+    {
+      "guid": "https://marixline.com/service/downstream20261208/",
       "hash": "conditional条件付運航"
     },
     {
@@ -28,6 +24,10 @@
     {
       "guid": "https://marixline.com/service/downstream20261202/",
       "hash": "normal通常運航"
+    },
+    {
+      "guid": "https://marixline.com/service/upstream20261208/",
+      "hash": "conditional条件付運航"
     },
     {
       "guid": "https://marixline.com/service/upstream20261206/",
