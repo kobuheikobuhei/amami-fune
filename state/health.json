@@ -2,31 +2,31 @@
   "aline-kagoshima-rss": {
     "ok": true,
     "consecutive_failures": 0,
-    "last_success": "2026-12-10T10:20:02.331Z",
+    "last_success": "2026-12-10T10:40:02.409Z",
     "last_error": null
   },
   "aline-amami-rss": {
     "ok": true,
     "consecutive_failures": 0,
-    "last_success": "2026-12-10T10:20:03.324Z",
+    "last_success": "2026-12-10T10:40:03.246Z",
     "last_error": null
   },
   "marix-service-rss": {
     "ok": true,
     "consecutive_failures": 0,
-    "last_success": "2026-12-10T10:20:05.767Z",
+    "last_success": "2026-12-10T10:40:05.435Z",
     "last_error": null
   },
   "kyodogumi-html": {
     "ok": true,
     "consecutive_failures": 0,
-    "last_success": "2026-12-10T10:20:06.382Z",
+    "last_success": "2026-12-10T10:40:06.039Z",
     "last_error": null
   },
   "kkb-norimono-ship": {
     "ok": true,
     "consecutive_failures": 0,
-    "last_success": "2026-12-10T10:20:07.393Z",
+    "last_success": "2026-12-10T10:40:07.003Z",
     "last_error": null
   }
 }
