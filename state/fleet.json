@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-11T04:04:21.490Z",
-  "from": "2026-12-10",
-  "to": "2026-12-14",
+  "checked_at": "2026-12-11T21:39:40.939Z",
+  "from": "2026-12-11",
+  "to": "2026-12-15",
   "sources": {
     "marue": "https://www.aline-ferry.com/cms/wp-content/uploads/2022/02/6d5e53b7057cf6c200fbd92bd92a187f.pdf",
     "marix": "https://marixline.com/price_schedule/",
@@ -10,14 +10,6 @@
   "departures": {
     "kagoshima_okinawa_down": [
       {
-        "date": "2026-12-10",
-        "ship": "クイーンコーラルプラス",
-        "depart": "18:00",
-        "operator_id": "marix",
-        "name": "マリックスライン",
-        "direction": "down"
-      },
-      {
         "date": "2026-12-11",
         "ship": "フェリーあけぼの",
         "operator_id": "marue",
@@ -45,19 +37,18 @@
         "depart": "18:00",
         "operator_id": "marix",
         "name": "マリックスライン",
+        "direction": "down"
+      },
+      {
+        "date": "2026-12-15",
+        "ship": "フェリーあけぼの",
+        "operator_id": "marue",
+        "name": "マルエーフェリー",
         "direction": "down"
       }
     ],
     "kagoshima_okinawa_up": [
       {
-        "date": "2026-12-10",
-        "ship": "クイーンコーラルクロス",
-        "depart": "07:00",
-        "operator_id": "marix",
-        "name": "マリックスライン",
-        "direction": "up"
-      },
-      {
         "date": "2026-12-11",
         "ship": "フェリー波之上",
         "operator_id": "marue",
@@ -86,16 +77,16 @@
         "operator_id": "marix",
         "name": "マリックスライン",
         "direction": "up"
+      },
+      {
+        "date": "2026-12-15",
+        "ship": "フェリー波之上",
+        "operator_id": "marue",
+        "name": "マルエーフェリー",
+        "direction": "up"
       }
     ],
     "amamikaiun_down": [
-      {
-        "date": "2026-12-10",
-        "ship": "フェリーあまみ",
-        "operator_id": "amamikaiun",
-        "name": "奄美海運",
-        "direction": "down"
-      },
       {
         "date": "2026-12-11",
         "ship": "フェリーきかい",
@@ -106,6 +97,13 @@
       {
         "date": "2026-12-14",
         "ship": "フェリーあまみ",
+        "operator_id": "amamikaiun",
+        "name": "奄美海運",
+        "direction": "down"
+      },
+      {
+        "date": "2026-12-15",
+        "ship": "フェリーきかい",
         "operator_id": "amamikaiun",
         "name": "奄美海運",
         "direction": "down"
@@ -122,6 +120,13 @@
       {
         "date": "2026-12-12",
         "ship": "フェリーきかい",
+        "operator_id": "amamikaiun",
+        "name": "奄美海運",
+        "direction": "up"
+      },
+      {
+        "date": "2026-12-15",
+        "ship": "フェリーあまみ",
         "operator_id": "amamikaiun",
         "name": "奄美海運",
         "direction": "up"
